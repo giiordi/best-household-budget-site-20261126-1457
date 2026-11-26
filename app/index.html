@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#203e35">
+  <meta name="description" content="Hearth is a calm, private place to plan your household's money.">
+  <title>Hearth — Your money, at home</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar" id="sidebar">
+    <a href="#/" class="brand" aria-label="Hearth dashboard"><svg viewBox="0 0 32 36" aria-hidden="true"><path d="M17 2C20 12 29 12 29 23a13 13 0 0 1-26 0c0-7 6-12 9-15-1 8 2 10 4 10 5-4 3-10 1-16Z" fill="currentColor"/><path d="M17 20c1 4 6 5 6 10a7 7 0 0 1-14 0c0-4 4-6 5-8 0 4 2 5 3 5 2-2 1-4 0-7Z" fill="#203e35"/></svg><span>hearth<span class="brand-period">.</span></span></a>
+    <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu <span>☰</span></button>
+    <div class="sidebar-content">
+      <p class="nav-caption">YOUR HOUSEHOLD</p>
+      <nav id="primary-nav" aria-label="Main navigation"></nav>
+      <div class="sidebar-note"><span class="tiny-sprout" aria-hidden="true">✧</span><strong>A little clarity.<br>A lot more possibility.</strong><p>Make room for what matters.</p></div>
+      <div class="household-mini"><span class="avatar">R</span><div><strong id="sidebar-household">The Rivera Household</strong><small>Your personal space</small></div><span class="status-dot" title="Stored on this device"></span></div>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="breadcrumb">Your household <span>/</span> <strong id="route-label">Overview</strong></div><div class="local-label"><span class="status-dot"></span> Private & stored on this device</div></header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="app-footer"><span>Made for real life. Built around you.</span><span>Hearth <span class="footer-spark">✧</span> A little more peace of mind.</span></footer>
+  </div>
+  <dialog id="editor-dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
